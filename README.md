@@ -21,7 +21,7 @@ Aplikasi ini disusun dengan memisahkan komponen widget (`lib/hello_world_widget.
 
 | 1. Hello World | 2. Perbesar | 3. Perkecil |
 | :---: | :---: | :---: |
-| ![Hello World](screenshots/hello-world.png) | ![Perbesar](screenshots/perbesar.png) | ![Perkecil](screenshots/perkecil.png) |
+| ![Hello World](./images/hello-world.png) | ![Perbesar](./images/perbesar.png) | ![Perkecil](./images/perkecil.png) |
 
 ## Teknologi & Tools
 * **Flutter SDK** & **Dart**
@@ -33,6 +33,10 @@ Aplikasi ini disusun dengan memisahkan komponen widget (`lib/hello_world_widget.
 
     flutter_application_1/
     ├── android/
+    ├── images/
+    │   ├── hello-world.png
+    │   ├── perbesar.png
+    │   └── perkecil.png
     ├── ios/
     ├── lib/
     │   ├── belajar_flutter_widget.dart
@@ -40,10 +44,6 @@ Aplikasi ini disusun dengan memisahkan komponen widget (`lib/hello_world_widget.
     │   └── main.dart
     ├── linux/
     ├── macos/
-    ├── screenshots/
-    │   ├── hello-world.png
-    │   ├── perbesar.png
-    │   └── perkecil.png
     ├── test/
     │   └── widget_test.dart
     ├── web/
